@@ -5,17 +5,17 @@
     "summary": "The attendance of students, teachers &amp; all staff of School Education Department.",
     "installs": "500,000+",
     "minInstalls": 500000,
-    "maxInstalls": 632467,
+    "maxInstalls": 633588,
     "score": 4.3333335,
     "scoreText": "4.3",
-    "ratings": 2375,
+    "ratings": 2374,
     "reviews": "http://gplayapidev.fly.dev/api/apps/in.gov.tnsedattendance.tnemis/reviews",
     "histogram": {
         "1": 210,
         "2": 30,
         "3": 140,
         "4": 370,
-        "5": 1623
+        "5": 1622
     },
     "price": 0,
     "free": true,
