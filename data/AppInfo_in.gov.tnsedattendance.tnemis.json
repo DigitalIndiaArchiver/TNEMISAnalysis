@@ -6,16 +6,16 @@
     "installs": "500,000+",
     "minInstalls": 500000,
     "maxInstalls": 633588,
-    "score": 4.3333335,
+    "score": 4.3361344,
     "scoreText": "4.3",
-    "ratings": 2374,
+    "ratings": 2377,
     "reviews": "http://gplayapidev.fly.dev/api/apps/in.gov.tnsedattendance.tnemis/reviews",
     "histogram": {
-        "1": 210,
-        "2": 30,
-        "3": 140,
-        "4": 370,
-        "5": 1622
+        "1": 209,
+        "2": 29,
+        "3": 139,
+        "4": 369,
+        "5": 1627
     },
     "price": 0,
     "free": true,

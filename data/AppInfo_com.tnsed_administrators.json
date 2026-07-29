@@ -6,16 +6,16 @@
     "installs": "10,000+",
     "minInstalls": 10000,
     "maxInstalls": 26300,
-    "score": 3.67,
+    "score": 3.6831684,
     "scoreText": "3.7",
-    "ratings": 121,
+    "ratings": 122,
     "reviews": "http://gplayapidev.fly.dev/api/apps/com.tnsed_administrators/reviews",
     "histogram": {
         "1": 27,
         "2": 6,
         "3": 7,
         "4": 16,
-        "5": 62
+        "5": 64
     },
     "price": 0,
     "free": true,
