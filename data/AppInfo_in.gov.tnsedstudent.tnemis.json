@@ -6,16 +6,16 @@
     "installs": "1,000,000+",
     "minInstalls": 1000000,
     "maxInstalls": 2607549,
-    "score": 4.0849557,
+    "score": 4.058511,
     "scoreText": "4.1",
-    "ratings": 5665,
+    "ratings": 5671,
     "reviews": "http://gplayapidev.fly.dev/api/apps/in.gov.tnsedstudent.tnemis/reviews",
     "histogram": {
-        "1": 891,
-        "2": 169,
-        "3": 340,
-        "4": 420,
-        "5": 3840
+        "1": 915,
+        "2": 191,
+        "3": 341,
+        "4": 422,
+        "5": 3800
     },
     "price": 0,
     "free": true,
